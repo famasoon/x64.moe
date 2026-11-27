@@ -6,6 +6,13 @@
 	"compatibility_flags": [
 		"nodejs_compat"
 	],
+	// カスタムドメイン
+    "routes": [
+        {
+            "pattern": "x64.moe",
+            "custom_domain": true
+        }
+    ],
 	"d1_databases": [
 		{
 			"binding": "DB",
